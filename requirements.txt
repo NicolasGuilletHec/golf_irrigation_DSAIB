@@ -1,0 +1,39 @@
+# Core data science
+pandas
+numpy
+scikit-learn
+
+# Geospatial data
+geopandas
+osmnx
+shapely
+pyproj
+rtree
+
+# Weather data
+meteostat
+requests
+tqdm
+
+# Satellite imagery & remote sensing
+rasterio
+earthengine-api
+sentinelhub
+geemap
+
+# Machine learning models
+xgboost
+lightgbm
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+python-dotenv
